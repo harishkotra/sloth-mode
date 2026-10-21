@@ -1,0 +1,14 @@
+1|DO|30|priya needs to resolve the invoice urgently
+2|DO|10|electricity needs paying before the deadline
+3|DO|60|dental appointment, two years overdue
+4|DUMP|5|never used, easily cancelled
+5|SLOTH|45|drafting a post, minimal effort
+6|SLOTH|20|reply to recruiter, quick response
+7|DO|60|domain renewal, critical for business
+8|SLOTH|15|text landlord, simple request
+9|SLOTH|45|accountant numbers, routine inquiry
+10|SLOTH|60|testimonial, small writing task
+11|DUMP|10|3000 emails, overwhelming task
+12|DUMP|90|rust learning, long-term project
+13|DUMP|75|photos, time-consuming, not urgent
+14|DUMP|20|crypto pitch, likely unwanted contact

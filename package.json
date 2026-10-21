@@ -1,0 +1,28 @@
+{
+  "name": "sloth-mode",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "An agent that does your dread while you do nothing.",
+  "scripts": {
+    "dev": "node server.mjs & vite",
+    "build": "tsc -b && vite build",
+    "start": "node server.mjs",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "smoke": "node scripts/smoke.mjs",
+    "eval": "vite-node scripts/eval.ts"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "^3.2.7"
+  }
+}

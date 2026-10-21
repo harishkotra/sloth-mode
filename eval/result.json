@@ -1,0 +1,285 @@
+{
+  "model": "gemma3:4b",
+  "runs": 5,
+  "items": 14,
+  "stableItems": 14,
+  "meanAgreement": 1,
+  "draftedMinutes": {
+    "min": 195,
+    "max": 215,
+    "mean": 205
+  },
+  "binsPerRun": [
+    {
+      "do": 4,
+      "sloth": 7,
+      "dump": 3
+    },
+    {
+      "do": 4,
+      "sloth": 7,
+      "dump": 3
+    },
+    {
+      "do": 4,
+      "sloth": 7,
+      "dump": 3
+    },
+    {
+      "do": 4,
+      "sloth": 7,
+      "dump": 3
+    },
+    {
+      "do": 4,
+      "sloth": 7,
+      "dump": 3
+    }
+  ],
+  "averageBins": {
+    "do": 4,
+    "sloth": 7,
+    "dump": 3
+  },
+  "perItem": [
+    {
+      "text": "Reply to Priya about the invoice that has been sitting there since the 3rd",
+      "verdicts": [
+        "do",
+        "do",
+        "do",
+        "do",
+        "do"
+      ],
+      "modal": "do",
+      "agree": 1,
+      "minutes": {
+        "min": 30,
+        "max": 30
+      },
+      "unstable": false
+    },
+    {
+      "text": "Pay the electricity bill before the 25th",
+      "verdicts": [
+        "do",
+        "do",
+        "do",
+        "do",
+        "do"
+      ],
+      "modal": "do",
+      "agree": 1,
+      "minutes": {
+        "min": 10,
+        "max": 10
+      },
+      "unstable": false
+    },
+    {
+      "text": "Book a dentist appointment, it has been two years",
+      "verdicts": [
+        "do",
+        "do",
+        "do",
+        "do",
+        "do"
+      ],
+      "modal": "do",
+      "agree": 1,
+      "minutes": {
+        "min": 60,
+        "max": 60
+      },
+      "unstable": false
+    },
+    {
+      "text": "Cancel the gym membership I never use",
+      "verdicts": [
+        "sloth",
+        "sloth",
+        "sloth",
+        "sloth",
+        "sloth"
+      ],
+      "modal": "sloth",
+      "agree": 1,
+      "minutes": {
+        "min": 10,
+        "max": 10
+      },
+      "unstable": false
+    },
+    {
+      "text": "Write the LinkedIn post I keep drafting in my head",
+      "verdicts": [
+        "sloth",
+        "sloth",
+        "sloth",
+        "sloth",
+        "sloth"
+      ],
+      "modal": "sloth",
+      "agree": 1,
+      "minutes": {
+        "min": 45,
+        "max": 45
+      },
+      "unstable": false
+    },
+    {
+      "text": "Reply to the recruiter from that company in Berlin",
+      "verdicts": [
+        "sloth",
+        "sloth",
+        "sloth",
+        "sloth",
+        "sloth"
+      ],
+      "modal": "sloth",
+      "agree": 1,
+      "minutes": {
+        "min": 20,
+        "max": 20
+      },
+      "unstable": false
+    },
+    {
+      "text": "Renew the domain before it expires",
+      "verdicts": [
+        "do",
+        "do",
+        "do",
+        "do",
+        "do"
+      ],
+      "modal": "do",
+      "agree": 1,
+      "minutes": {
+        "min": 15,
+        "max": 60
+      },
+      "unstable": false
+    },
+    {
+      "text": "Text my landlord about the leaking tap",
+      "verdicts": [
+        "sloth",
+        "sloth",
+        "sloth",
+        "sloth",
+        "sloth"
+      ],
+      "modal": "sloth",
+      "agree": 1,
+      "minutes": {
+        "min": 10,
+        "max": 15
+      },
+      "unstable": false
+    },
+    {
+      "text": "Ask the accountant for the Q2 numbers",
+      "verdicts": [
+        "sloth",
+        "sloth",
+        "sloth",
+        "sloth",
+        "sloth"
+      ],
+      "modal": "sloth",
+      "agree": 1,
+      "minutes": {
+        "min": 40,
+        "max": 45
+      },
+      "unstable": false
+    },
+    {
+      "text": "Write a testimonial for the freelancer who redesigned my site",
+      "verdicts": [
+        "sloth",
+        "sloth",
+        "sloth",
+        "sloth",
+        "sloth"
+      ],
+      "modal": "sloth",
+      "agree": 1,
+      "minutes": {
+        "min": 60,
+        "max": 60
+      },
+      "unstable": false
+    },
+    {
+      "text": "Clean out 3,000 unread emails",
+      "verdicts": [
+        "dump",
+        "dump",
+        "dump",
+        "dump",
+        "dump"
+      ],
+      "modal": "dump",
+      "agree": 1,
+      "minutes": {
+        "min": 10,
+        "max": 15
+      },
+      "unstable": false
+    },
+    {
+      "text": "Learn Rust properly this time",
+      "verdicts": [
+        "dump",
+        "dump",
+        "dump",
+        "dump",
+        "dump"
+      ],
+      "modal": "dump",
+      "agree": 1,
+      "minutes": {
+        "min": 15,
+        "max": 90
+      },
+      "unstable": false
+    },
+    {
+      "text": "Organise the 4,000 photos in my camera roll",
+      "verdicts": [
+        "dump",
+        "dump",
+        "dump",
+        "dump",
+        "dump"
+      ],
+      "modal": "dump",
+      "agree": 1,
+      "minutes": {
+        "min": 15,
+        "max": 75
+      },
+      "unstable": false
+    },
+    {
+      "text": "Reply to the guy who keeps pitching me crypto",
+      "verdicts": [
+        "sloth",
+        "sloth",
+        "sloth",
+        "sloth",
+        "sloth"
+      ],
+      "modal": "sloth",
+      "agree": 1,
+      "minutes": {
+        "min": 10,
+        "max": 20
+      },
+      "unstable": false
+    }
+  ],
+  "generatedAt": "2026-10-20T07:02:38.427Z"
+}
