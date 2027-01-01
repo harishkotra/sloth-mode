@@ -123,3 +123,15 @@ The parser and the policy are tested against `src/lib/__fixtures__/triage-raw.tx
 ## Stack
 
 Vite + React + TypeScript, a ~200 line Node server, and one dependence on an OpenAI-compatible endpoint. No agent framework, no vector store, no orchestration layer. The whole thing is a prompt with an opinion about how much work a person should do in a day.
+
+## License
+
+MITNC-1.1: MIT-style terms plus a No Capture clause.
+
+Use, copy, modify, merge, publish, distribute and sell this freely, commercial use included.
+
+It is not OSI open source. A lab that trains on public knowledge and then restricts public
+research, or VIP-gates frontier models to a hand-picked few, is excluded from the license
+until that conduct has been cured publicly for 30 consecutive days.
+
+See [LICENSE](LICENSE) for the full text.
